@@ -2,6 +2,15 @@
 
 给出一个行业名称、一段项目简介或一份商业计划书（BP），让支持 Skill 的 Agent 生成中文行业研究提纲或完整报告。报告覆盖行业、市场、产业链、竞争、资本市场和综合研判六个主题。
 
+## 产出示例
+
+[阅读完整报告：中国 K12 教培行业研究报告](examples/k12-industry-research.md)（资料截止日为 2026 年 11 月 25 日）
+
+这份报告研究中国大陆小学至普通高中阶段的校外培训，同时考察智能学习硬件和校内课后服务。可以从两个问题看这套框架如何用于具体行业：
+
+- **市场规模为什么相差这么大？** 第 2.2 节并列多家机构的估算，标出各自是否计入高中学科培训、素质教育和校内课后服务。
+- **哪些变化会影响未来需求？** 第 6.2 节围绕高中培训政策、普高扩招和 AI 学习服务列出三种情景，写明各自的触发条件，并标注概率为主观判断。
+
 ## 在 WorkBuddy 中使用
 
 [打开 N3 行业研究框架的 WorkBuddy 分享页](https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs2612040kmppkwNpBCTRapkLzo0wl&share_way=link&sig=zkAkLOjjNYRQpeS6)
