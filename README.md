@@ -8,11 +8,13 @@
 
 [<img src="assets/workbuddy-skill-card.png" width="320" alt="用微信扫描小程序码，查看 WorkBuddy 行业尽调报告技能">](https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs2612040kmppkwNpBCTRapkLzo0wl&share_way=link&sig=zkAkLOjjNYRQpeS6)
 
+此分享入口目前对应 1.0.0。要使用 1.1.0 的双格式交付，可从下方下载新版 Skill 包。
+
 使用这个 Skill 时，可以直接提供行业名称，也可以附上项目简介或 BP，再说明需要研究提纲还是完整报告。
 
 ## 在其他支持 Skill 的 Agent 中使用
 
-克隆仓库，将包含 [SKILL.md](SKILL.md) 和 [报告模板](templates/report.md) 的整个目录放入 Agent 的 skills 目录，按平台方式加载。完整报告所需的资料读取和公开搜索能力由运行平台提供。
+下载 [v1.1.0 Skill 压缩包](https://github.com/ActureHub/n3-industry-research/releases/download/v1.1.0/n3-industry-research-1.1.0.zip)，解压后将整个 n3-industry-research 目录放入 Agent 的 skills 目录，按平台方式加载。完整报告所需的资料读取和公开搜索能力由运行平台提供。
 
 ## 调用示例
 
@@ -22,11 +24,13 @@
 
 **生成完整报告**
 
-> 使用 n3-industry-research，研究截至 2025 年底中国工业机器人减速器市场。写一份 Markdown 报告，在市场规模和增速旁标明年份、统计口径和来源。不同来源的估算有差异时，请解释差异。
+> 使用 n3-industry-research，研究截至 2025 年底中国工业机器人减速器市场。生成完整报告，在市场规模和增速旁标明年份、统计口径和来源。不同来源的估算有差异时，请解释差异。
 
-完整报告默认使用 Markdown。六章的子节可按行业调整，模板中的占位提示会在生成时替换。
+完整报告默认交付 Markdown 原文和同名的单文件 HTML 图文版，提纲默认交付 Markdown。HTML 可下载后用浏览器离线打开，正文、表格和来源与 Markdown 对应，配图随章节呈现。
 
 ## 产出示例
+
+[下载 K12 图文报告（HTML）](https://github.com/ActureHub/n3-industry-research/releases/download/v1.1.0/k12-industry-research.html)，用浏览器打开即可查看全文和学习平板销量图。也可以查看[样例源文件](examples/k12-industry-research.html)，或直接阅读下方的 Markdown 全文。
 
 # 中国 K12 教培行业研究报告
 
