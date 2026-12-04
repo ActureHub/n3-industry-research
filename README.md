@@ -6,6 +6,8 @@
 
 [打开 N3 行业研究框架的 WorkBuddy 分享页](https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs2612040kmppkwNpBCTRapkLzo0wl&share_way=link&sig=zkAkLOjjNYRQpeS6)
 
+[<img src="assets/workbuddy-skill-card.png" width="320" alt="用微信扫描小程序码，查看 WorkBuddy 行业尽调报告技能">](https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs2612040kmppkwNpBCTRapkLzo0wl&share_way=link&sig=zkAkLOjjNYRQpeS6)
+
 使用这个 Skill 时，可以直接提供行业名称，也可以附上项目简介或 BP，再说明需要研究提纲还是完整报告。
 
 ## 在其他支持 Skill 的 Agent 中使用
